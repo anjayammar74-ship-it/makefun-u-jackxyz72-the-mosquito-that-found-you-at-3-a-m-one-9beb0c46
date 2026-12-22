@@ -3,6 +3,9 @@
 ![Python](https://img.shields.io/badge/python-3.13-blue)
 ![License: MIT](https://img.shields.io/badge/license-MIT-green)
 ![make.fun](https://img.shields.io/badge/make.fun-entry-orange)
+![make.fun competition](https://make.fun/badge/u-jackxyz72-the-mosquito-that-found-you-at-3-a-m-one-9beb0c46.svg)
+![make.fun rank](https://make.fun/badge/u-jackxyz72-the-mosquito-that-found-you-at-3-a-m-one-9beb0c46/anjayammar74-ship-it/makefun-u-jackxyz72-the-mosquito-that-found-you-at-3-a-m-one-9beb0c46/rank.svg)
+![make.fun reward](https://make.fun/badge/u-jackxyz72-the-mosquito-that-found-you-at-3-a-m-one-9beb0c46/anjayammar74-ship-it/makefun-u-jackxyz72-the-mosquito-that-found-you-at-3-a-m-one-9beb0c46/reward.svg)
 
 > 3:04 a.m., bedside pillow: I bit your left ankle—your blanket left the window open for me.
 
